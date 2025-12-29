@@ -1,0 +1,7 @@
+timestamp,category,severity,score,description
+2025-12-25 05:24:03.733576,liquidity,Critical,1.0,Elevated liquidity risk detected
+2025-12-29 06:24:03.733576,credit_risk,Critical,0.9976923076923077,Elevated credit risk risk detected
+2025-12-28 00:24:03.733576,interest_rate,Critical,0.9441929499072353,Elevated interest rate risk detected
+2025-12-17 02:24:03.733576,inflation,Critical,0.84,Elevated inflation risk detected
+2025-12-29 07:24:03.733576,market_volatility,High,0.7910135511349582,Elevated market volatility risk detected
+2025-12-28 19:24:03.733576,geopolitical,High,0.734197776080129,Elevated geopolitical risk detected

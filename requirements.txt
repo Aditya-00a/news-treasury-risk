@@ -1,0 +1,25 @@
+# News-Based Treasury Risk Platform
+# Python Dependencies
+
+# Core Data Science
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Optional: Enhanced NLP (for production)
+# nltk>=3.8.0
+# spacy>=3.5.0
+# textblob>=0.17.0
+# transformers>=4.30.0  # For advanced sentiment models
+
+# Optional: News API clients
+# newsapi-python>=0.2.7
+# feedparser>=6.0.0
+# requests>=2.31.0
+
+# Optional: Jupyter support
+jupyter>=1.0.0
+notebook>=7.0.0
